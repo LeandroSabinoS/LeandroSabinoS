@@ -1,7 +1,7 @@
 <h1 align="center">Oi 👋, Eu sou Leandro.</h1>
 <h3 align="center">Um curioso e apaixonado por desbravar dados.</h3>
 
-- 🌱 Atualmente estou aprendendo **Postgres, Power BI e Machine Learning.**
+- 🌱 Atualmente estou aprendendo **SQL, Inferência Causal e Machine Learning.**
 
 - 💬 Me pergunte sobre **Python, Excel e SQL.**
 
