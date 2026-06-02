@@ -3,8 +3,6 @@
 
 - 🌱 Atualmente estou aprendendo **SQL, Inferência Causal e Machine Learning.**
 
-- 💬 Me pergunte sobre **Python, Excel e SQL.**
-
 - 📫 Você me encontra pelo e-mail: **leandrosabino08@gmail.com.**
 
 Profissional com experiência em Business Intelligence, Power BI e análise de dados, atuando no desenvolvimento de soluções analíticas para transformar dados em informações relevantes ao negócio.
