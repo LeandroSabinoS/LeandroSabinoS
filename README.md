@@ -1,21 +1,21 @@
 <h1 align="center">Oi 👋, Eu sou Leandro.</h1>
 <h3 align="center">Um curioso e apaixonado por desbravar dados.</h3>
 
-- 🌱 Atualmente estou aprendendo **SQL, Inferência Causal e Machine Learning.**
+- 🌱 Atualmente estou estudando **Inferência Causal e Machine Learning.**
 
 - 📫 Você me encontra pelo e-mail: **leandrosabino08@gmail.com.**
 
-Profissional com experiência em Business Intelligence, Power BI e análise de dados, atuando no desenvolvimento de soluções analíticas para transformar dados em informações relevantes ao negócio.
+Profissional com experiência em análise e ciência de dados, atuando no desenvolvimento de soluções analíticas para transformar dados em informações relevantes ao negócio.
 
-Vivência na construção de dashboards gerenciais, estruturação de indicadores, modelagem de dados, criação de medidas DAX, tratamento de dados no Power Query, automação de rotinas e sustentação de relatórios publicados.
+Vivência no desenvolvimento de DAGs, modelagem de dados, inferência causal, construção de dashboards gerenciais, estruturação de indicadores e automação de rotinas.
 
 Perfil orientado à resolução de problemas, melhoria de processos, qualidade da informação e geração de insights para apoiar a tomada de decisão em diferentes áreas de negócio.
 
-Atualmente tenho trabalho em projetos voltados à ciência de dados e suas implicações na resolução de problemas.
+Atualmente tenho trabalho em projetos voltados à ciência de dados e suas implicações na resolução de problemas na inferência causal.
 
-Áreas de interesse: Ciência de Dados, Análise de Dados.
+Áreas de interesse: Inferência Causal, Probabilidade e Machine Learning.
 
-- ⚡ Sou apaixonado por música clássica: **Adoro tocar piano.**
+- ⚡ Sou apaixonado por música clássica e crossfit**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
