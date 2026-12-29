@@ -15,7 +15,7 @@ Atualmente tenho trabalho em projetos voltados à ciência de dados e suas impli
 
 Áreas de interesse: Inferência Causal, Probabilidade e Machine Learning.
 
-- ⚡ Sou apaixonado por música clássica e crossfit**
+- ⚡ Sou apaixonado por música clássica e crossfit.
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
